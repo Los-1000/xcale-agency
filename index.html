@@ -1,474 +1,592 @@
-<!-- Xcale Agency - Super Landing (Home) -->
 <!DOCTYPE html>
-<html class="dark" lang="es"><head>
+<html lang="es" class="no-js">
+<head>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
 <meta name="color-scheme" content="dark"/>
-<style>html{background-color:#101415;color-scheme:dark}</style>
-<title>Xcale Agency · Ingeniería de Software, IA y Conversión</title>
-<meta content="Agencia de ingeniería digital: software a medida, chatbots con IA, landing pages de alto rendimiento, automatización de procesos, consultoría AI y Business Intelligence." name="description"/>
+<meta name="theme-color" content="#101415"/>
+<title>Xcale Agency · Software, IA y automatización para PYMEs de LATAM</title>
+<meta name="description" content="Software a medida, chatbots con IA, landing pages, automatización de procesos, consultoría de IA y Business Intelligence. Un solo equipo para vender más y trabajar menos en tareas manuales. Diagnóstico gratis de 30 min."/>
+<link rel="canonical" href="https://xcale.lat/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Xcale Agency · Menos trabajo manual. Más clientes."/>
+<meta property="og:description" content="Software, IA y automatización para PYMEs de LATAM. Agenda un diagnóstico gratis de 30 minutos."/>
+<meta property="og:image" content="https://xcale.lat/xcale-logo.png"/>
+<meta property="og:locale" content="es_LA"/>
+<link rel="icon" type="image/png" href="favicon.png"/>
+<style>html{background:#101415;color-scheme:dark}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="xcale.css?v=2"/>
-<style>
-        body { }
-        .glow-effect:hover { box-shadow: 0 0 24px rgba(30, 125, 184, 0.35); border-color: rgba(146,204,255,0.5); }
-        .bg-grid-pattern {
-            background-image: linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px),
-                              linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px);
-            background-size: 40px 40px;
-        }
-        html { scroll-behavior: smooth; }
-        @keyframes xcMenuSlide { from { transform: translateX(100%); } to { transform: translateX(0); } }
-        @keyframes xcMenuFade { from { opacity: 0; } to { opacity: 1; } }
-        #mobile-menu:not(.hidden) > div:last-child { animation: xcMenuSlide 0.28s cubic-bezier(0.16, 1, 0.3, 1); }
-        #mobile-menu:not(.hidden) > div:first-child { animation: xcMenuFade 0.25s ease; }
-        html, body { overflow-x: hidden; max-width: 100%; }
-    </style>
-<link href="favicon.png" rel="icon" type="image/png"/>
-<!-- Calendly (popup para botones de agenda) -->
-<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;display=swap"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&amp;display=block"/>
+<link rel="stylesheet" href="home.css?v=1"/>
+<link rel="stylesheet" href="https://assets.calendly.com/assets/external/widget.css"/>
 <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<script>document.documentElement.classList.remove('no-js');</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Xcale Agency",
+  "url": "https://xcale.lat/",
+  "logo": "https://xcale.lat/xcale-logo.png",
+  "areaServed": "Latinoamérica",
+  "description": "Software a medida, chatbots con IA, landing pages, automatización, consultoría de IA y Business Intelligence para PYMEs.",
+  "makesOffer": [
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Desarrollo de Software a Medida"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"ChatBots Inteligentes"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Landing Pages & Web"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Automatización & Diagnóstico de Procesos"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"IA & Consultoría"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Data Analytics & Business Intelligence"}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="nav__logo" href="#top" aria-label="Xcale Agency, inicio">
+      <img src="xcale-logo.webp" alt="Xcale Agency" width="300" height="224" fetchpriority="high"/>
+    </a>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#casos">Casos</a>
+      <a href="#proceso">Cómo trabajamos</a>
+      <a href="#modelos">Planes</a>
+      <a href="#faq">Preguntas</a>
+    </nav>
+    <a class="btn btn--primary btn--sm nav__cta" href="#contacto" data-calendly>Agendar diagnóstico</a>
+    <button class="nav__burger" type="button" aria-label="Abrir menú" aria-controls="drawer" aria-expanded="false" data-drawer-open>
+      <span class="ms" aria-hidden="true">menu</span>
+    </button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__bg" data-drawer-close></div>
+  <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Menú">
+    <div class="drawer__top">
+      <img src="xcale-logo.webp" alt="Xcale Agency" width="300" height="224" loading="lazy"/>
+      <button class="nav__burger" type="button" aria-label="Cerrar menú" data-drawer-close><span class="ms" aria-hidden="true">close</span></button>
+    </div>
+    <a class="drawer__link" href="#servicios">Servicios</a>
+    <a class="drawer__link" href="#casos">Casos</a>
+    <a class="drawer__link" href="#proceso">Cómo trabajamos</a>
+    <a class="drawer__link" href="#modelos">Planes</a>
+    <a class="drawer__link" href="#faq">Preguntas frecuentes</a>
+    <p class="drawer__label">Detalle de servicios</p>
+    <a class="drawer__link" href="desarrollo-software.html"><span class="ms" aria-hidden="true">code</span>Software a Medida</a>
+    <a class="drawer__link" href="chatbots.html"><span class="ms" aria-hidden="true">smart_toy</span>ChatBots Inteligentes</a>
+    <a class="drawer__link" href="landing-pages.html"><span class="ms" aria-hidden="true">trending_up</span>Landing Pages &amp; Web</a>
+    <a class="drawer__link" href="automatizacion.html"><span class="ms" aria-hidden="true">tune</span>Automatización &amp; Diagnóstico</a>
+    <a class="drawer__link" href="consultoria-ai.html"><span class="ms" aria-hidden="true">model_training</span>IA &amp; Consultoría</a>
+    <a class="drawer__link" href="data-analytics.html"><span class="ms" aria-hidden="true">insights</span>Data Analytics &amp; BI</a>
+    <a class="btn btn--primary btn--block" style="margin-top:20px" href="#contacto" data-calendly>Agendar diagnóstico gratis</a>
+  </div>
+</div>
+
+<main id="main">
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="wrap hero__grid">
+    <div>
+      <span class="hero__tag"><span class="dot" aria-hidden="true"></span><b>Software · IA · Datos</b> para PYMEs de LATAM</span>
+      <h1>Menos trabajo manual. <em>Más clientes.</em></h1>
+      <p class="hero__sub">Construimos el software, los chatbots y las automatizaciones que tu negocio necesita para crecer sin contratar el doble. Un solo equipo, de la idea al despliegue.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#contacto" data-calendly>Agendar diagnóstico gratis <span class="ms" aria-hidden="true">arrow_forward</span></a>
+        <a class="btn btn--ghost" href="#servicios">Ver qué hacemos</a>
+      </div>
+      <div class="hero__reassure">
+        <span><span class="ms" aria-hidden="true">schedule</span>30 minutos</span>
+        <span><span class="ms" aria-hidden="true">payments</span>Sin costo</span>
+        <span><span class="ms" aria-hidden="true">handshake</span>Sin compromiso</span>
+      </div>
+    </div>
+
+    <!-- Visual: flujo real de un lead automatizado -->
+    <div class="flow" id="flow" role="img" aria-label="Ejemplo: un cliente escribe por WhatsApp, el asistente con IA responde y agenda, el lead se registra en el CRM y el dashboard se actualiza solo.">
+      <div class="flow__bar" aria-hidden="true">
+        <b>Un lead, sin tocar nada</b>
+        <span class="live"><i></i>En vivo</span>
+      </div>
+      <ol class="flow__steps" aria-hidden="true">
+        <li class="flow__step">
+          <span class="flow__ico ms">chat</span>
+          <div><div class="flow__t">WhatsApp · Cliente nuevo</div><span class="bubble">Hola, ¿tienen disponibilidad esta semana?</span></div>
+          <span class="flow__time">21:47</span>
+        </li>
+        <li class="flow__step">
+          <span class="flow__ico ms">smart_toy</span>
+          <div><div class="flow__t">Asistente IA · responde en segundos</div><span class="bubble bubble--bot">¡Sí! Tengo jueves 10:00 u 16:30. ¿Cuál te queda mejor?</span></div>
+          <span class="flow__time">21:47</span>
+        </li>
+        <li class="flow__step">
+          <span class="flow__ico ms">bolt</span>
+          <div><div class="flow__t">Automatización</div><div class="flow__m">Cita agendada · Lead creado en CRM · Aviso al equipo</div></div>
+          <span class="flow__time">21:48</span>
+        </li>
+        <li class="flow__step">
+          <span class="flow__ico flow__ico--accent ms">insights</span>
+          <div style="width:100%"><div class="flow__t">Dashboard · se actualiza solo</div>
+            <div class="flow__kpis">
+              <div class="kpi"><small>Leads hoy</small><b>+1</b></div>
+              <div class="kpi"><small>Resp. promedio</small><b class="ok">12 s</b></div>
+              <div class="kpi"><small>Fuera de horario</small><b>Cubierto</b></div>
+            </div>
+          </div>
+          <span class="flow__time"></span>
+        </li>
+      </ol>
+      <span class="flow__note" aria-hidden="true">Mientras tu equipo dormía</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STACK ================= -->
+<div class="stack" aria-label="Tecnologías con las que trabajamos">
+  <div class="wrap stack__in">
+    <span class="stack__label">Trabajamos con</span>
+    <div class="stack__track">
+      <div class="stack__row">
+        <span>WhatsApp Business API</span><span>OpenAI</span><span>Claude</span><span>Power BI</span><span>Python</span><span>SQL</span><span>n8n</span><span>Make</span><span>Google Workspace</span><span>HubSpot</span><span>React</span><span>Node.js</span><span>Tableau</span><span>Shopify</span>
+        <span aria-hidden="true">WhatsApp Business API</span><span aria-hidden="true">OpenAI</span><span aria-hidden="true">Claude</span><span aria-hidden="true">Power BI</span><span aria-hidden="true">Python</span><span aria-hidden="true">SQL</span><span aria-hidden="true">n8n</span><span aria-hidden="true">Make</span><span aria-hidden="true">Google Workspace</span><span aria-hidden="true">HubSpot</span><span aria-hidden="true">React</span><span aria-hidden="true">Node.js</span><span aria-hidden="true">Tableau</span><span aria-hidden="true">Shopify</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= PROBLEMA ================= -->
+<section class="section" id="problema">
+  <div class="wrap">
+    <div class="sec-head sec-head--split rv">
+      <div>
+        <span class="eyebrow">¿Te suena?</span>
+        <h2 class="h2" style="margin-top:18px">Tu negocio creció. Tus procesos, no.</h2>
+      </div>
+      <p class="lead">La mayoría de las PYMEs no tiene un problema de ventas: tiene horas perdidas en tareas repetitivas, mensajes sin responder y decisiones tomadas a ciegas. Esto es lo que más escuchamos:</p>
+    </div>
+    <div class="pains">
+      <div class="pain rv"><span class="pain__n">01</span><p class="pain__q">“Respondemos WhatsApp a mano y se nos escapan clientes por la noche.”</p><p class="pain__a">Un asistente con IA que contesta, califica y agenda 24/7. <a href="chatbots.html">ChatBots →</a></p></div>
+      <div class="pain rv"><span class="pain__n">02</span><p class="pain__q">“Mi equipo pasa medio día copiando datos entre Excel, correo y el sistema.”</p><p class="pain__a">Mapeamos el proceso y lo automatizamos de punta a punta. <a href="automatizacion.html">Automatización →</a></p></div>
+      <div class="pain rv"><span class="pain__n">03</span><p class="pain__q">“Pago anuncios, pero la web no convierte y no sé qué funciona.”</p><p class="pain__a">Una landing rápida, clara y medida desde el primer clic. <a href="landing-pages.html">Landing Pages →</a></p></div>
+      <div class="pain rv"><span class="pain__n">04</span><p class="pain__q">“Armar el reporte del mes me cuesta días, y llega tarde.”</p><p class="pain__a">Dashboards que se actualizan solos con tus números reales. <a href="data-analytics.html">Data &amp; BI →</a></p></div>
+      <div class="pain rv"><span class="pain__n">05</span><p class="pain__q">“Ningún software del mercado se adapta a cómo trabajamos.”</p><p class="pain__a">Lo construimos a tu medida, y es tuyo. <a href="desarrollo-software.html">Software →</a></p></div>
+      <div class="pain rv"><span class="pain__n">06</span><p class="pain__q">“Todos hablan de IA, pero no sé dónde me sirve de verdad.”</p><p class="pain__a">Diagnóstico, hoja de ruta y una prueba de concepto antes de invertir en grande. <a href="consultoria-ai.html">IA &amp; Consultoría →</a></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICIOS ================= -->
+<section class="section svc" id="servicios">
+  <div class="wrap">
+    <div class="sec-head sec-head--split rv">
+      <div>
+        <span class="eyebrow">Servicios</span>
+        <h2 class="h2" style="margin-top:18px">Seis disciplinas. Un solo equipo.</h2>
+      </div>
+      <p class="lead">No tienes que coordinar a un programador, una agencia de marketing y un consultor por separado. Diseñamos la solución completa y la hacemos funcionar junta.</p>
+    </div>
+
+    <div class="svc__grid">
+      <div class="svc__list" role="tablist" aria-label="Servicios" aria-orientation="vertical">
+        <button class="svc__tab" role="tab" id="t-sw" aria-controls="p-sw" aria-selected="true"><span class="n">01</span><span class="t">Desarrollo de Software a Medida</span><span class="ms" aria-hidden="true">arrow_forward</span></button>
+        <button class="svc__tab" role="tab" id="t-bot" aria-controls="p-bot" aria-selected="false" tabindex="-1"><span class="n">02</span><span class="t">ChatBots Inteligentes</span><span class="ms" aria-hidden="true">arrow_forward</span></button>
+        <button class="svc__tab" role="tab" id="t-lp" aria-controls="p-lp" aria-selected="false" tabindex="-1"><span class="n">03</span><span class="t">Landing Pages &amp; Web</span><span class="ms" aria-hidden="true">arrow_forward</span></button>
+        <button class="svc__tab" role="tab" id="t-auto" aria-controls="p-auto" aria-selected="false" tabindex="-1"><span class="n">04</span><span class="t">Automatización &amp; Diagnóstico</span><span class="ms" aria-hidden="true">arrow_forward</span></button>
+        <button class="svc__tab" role="tab" id="t-ai" aria-controls="p-ai" aria-selected="false" tabindex="-1"><span class="n">05</span><span class="t">IA &amp; Consultoría</span><span class="ms" aria-hidden="true">arrow_forward</span></button>
+        <button class="svc__tab" role="tab" id="t-bi" aria-controls="p-bi" aria-selected="false" tabindex="-1"><span class="n">06</span><span class="t">Data Analytics &amp; BI</span><span class="ms" aria-hidden="true">arrow_forward</span></button>
+      </div>
+
+      <div>
+        <article class="svc__panel" role="tabpanel" id="p-sw" aria-labelledby="t-sw" tabindex="0">
+          <div class="svc__kicker"><span class="ms" aria-hidden="true">code</span>Software a medida</div>
+          <h3>Sistemas que se adaptan a tu negocio, no al revés.</h3>
+          <p>Plataformas web, portales de clientes y apps internas con arquitectura robusta, escalable y segura. Convertimos tu operación —hoy repartida entre Excel y WhatsApp— en un sistema que crece contigo.</p>
+          <div class="svc__cols">
+            <div><h4>Qué recibes</h4><ul class="ticks"><li>Plataforma web o app a medida</li><li>Integraciones y APIs con tus herramientas</li><li>Panel de administración y roles</li><li>Código y documentación entregados</li></ul></div>
+            <div><h4>Para quién</h4><p class="ideal"><b>Ideal si</b> tu operación ya no cabe en hojas de cálculo y ningún software genérico encaja con tu forma de trabajar.</p><div class="chips"><span>APIs</span><span>Escalabilidad</span><span>Seguridad</span></div></div>
+          </div>
+          <div class="svc__foot"><a class="btn btn--primary btn--sm" href="#contacto" data-calendly>Cotizar mi proyecto</a><a class="link-arrow" href="desarrollo-software.html">Ver el servicio completo <span class="ms" aria-hidden="true">arrow_outward</span></a></div>
+        </article>
+
+        <article class="svc__panel" role="tabpanel" id="p-bot" aria-labelledby="t-bot" tabindex="0" hidden>
+          <div class="svc__kicker"><span class="ms" aria-hidden="true">smart_toy</span>ChatBots inteligentes</div>
+          <h3>Atiende, califica y agenda a cualquier hora.</h3>
+          <p>Asistentes virtuales con IA entrenados con la información de tu negocio. Responden en WhatsApp, web e Instagram, se conectan a tu CRM y derivan a una persona cuando hace falta.</p>
+          <div class="svc__cols">
+            <div><h4>Qué recibes</h4><ul class="ticks"><li>Asistente con IA entrenado con tus datos</li><li>Omnicanal: WhatsApp, web, redes</li><li>Integración con CRM y agenda</li><li>Traspaso a humano y reportes</li></ul></div>
+            <div><h4>Para quién</h4><p class="ideal"><b>Ideal si</b> pierdes ventas por responder tarde o tu equipo repite las mismas respuestas todo el día.</p><div class="chips"><span>NLP</span><span>24/7</span><span>CRM</span></div></div>
+          </div>
+          <div class="svc__foot"><a class="btn btn--primary btn--sm" href="#contacto" data-calendly>Quiero mi chatbot</a><a class="link-arrow" href="chatbots.html">Ver el servicio completo <span class="ms" aria-hidden="true">arrow_outward</span></a></div>
+        </article>
+
+        <article class="svc__panel" role="tabpanel" id="p-lp" aria-labelledby="t-lp" tabindex="0" hidden>
+          <div class="svc__kicker"><span class="ms" aria-hidden="true">trending_up</span>Landing pages &amp; web</div>
+          <h3>Páginas que convierten visitas en conversaciones.</h3>
+          <p>Diseño, copy persuasivo y SEO técnico en un sitio que carga rápido en cualquier celular. Todo medido para que sepas qué anuncio trae clientes y cuál solo gasta.</p>
+          <div class="svc__cols">
+            <div><h4>Qué recibes</h4><ul class="ticks"><li>Diseño y textos orientados a conversión</li><li>Velocidad y SEO técnico</li><li>Analítica, píxeles y eventos configurados</li><li>Formularios conectados a tu CRM</li></ul></div>
+            <div><h4>Para quién</h4><p class="ideal"><b>Ideal si</b> inviertes en publicidad y tu web actual no genera contactos, o no sabes medir qué funciona.</p><div class="chips"><span>Conversión</span><span>SEO</span><span>Analítica</span></div></div>
+          </div>
+          <div class="svc__foot"><a class="btn btn--primary btn--sm" href="#contacto" data-calendly>Quiero mi landing</a><a class="link-arrow" href="landing-pages.html">Ver el servicio completo <span class="ms" aria-hidden="true">arrow_outward</span></a></div>
+        </article>
+
+        <article class="svc__panel" role="tabpanel" id="p-auto" aria-labelledby="t-auto" tabindex="0" hidden>
+          <div class="svc__kicker"><span class="ms" aria-hidden="true">tune</span>Automatización &amp; diagnóstico</div>
+          <h3>Recupera las horas que hoy se van en copiar y pegar.</h3>
+          <p>Auditamos tus procesos, encontramos los cuellos de botella y automatizamos lo repetitivo: facturación, reportes, seguimientos, carga de datos. Tu equipo vuelve a hacer el trabajo que importa.</p>
+          <div class="svc__cols">
+            <div><h4>Qué recibes</h4><ul class="ticks"><li>Mapa de procesos y fricciones</li><li>Priorización por impacto y esfuerzo</li><li>Automatizaciones y RPA en producción</li><li>Monitoreo y alertas</li></ul></div>
+            <div><h4>Para quién</h4><p class="ideal"><b>Ideal si</b> tu equipo mueve datos a mano entre sistemas o los errores operativos te cuestan dinero.</p><div class="chips"><span>Auditoría</span><span>RPA</span><span>Integraciones</span></div></div>
+          </div>
+          <div class="svc__foot"><a class="btn btn--primary btn--sm" href="#contacto" data-calendly>Diagnosticar mis procesos</a><a class="link-arrow" href="automatizacion.html">Ver el servicio completo <span class="ms" aria-hidden="true">arrow_outward</span></a></div>
+        </article>
+
+        <article class="svc__panel" role="tabpanel" id="p-ai" aria-labelledby="t-ai" tabindex="0" hidden>
+          <div class="svc__kicker"><span class="ms" aria-hidden="true">model_training</span>IA &amp; consultoría</div>
+          <h3>IA donde da retorno, no donde da titulares.</h3>
+          <p>Evaluamos qué tan lista está tu empresa, definimos una hoja de ruta y validamos con una prueba de concepto antes de escalar. Machine Learning, visión por computadora y LLMs a medida, con ética y seguridad.</p>
+          <div class="svc__cols">
+            <div><h4>Qué recibes</h4><ul class="ticks"><li>Evaluación de AI Readiness</li><li>Hoja de ruta priorizada</li><li>Prueba de concepto funcional</li><li>Lineamientos de datos y seguridad</li></ul></div>
+            <div><h4>Para quién</h4><p class="ideal"><b>Ideal si</b> quieres usar IA en tu negocio pero no sabes por dónde empezar ni cuánto invertir.</p><div class="chips"><span>LLMs</span><span>ML predictivo</span><span>Computer Vision</span></div></div>
+          </div>
+          <div class="svc__foot"><a class="btn btn--primary btn--sm" href="#contacto" data-calendly>Hablar con un consultor</a><a class="link-arrow" href="consultoria-ai.html">Ver el servicio completo <span class="ms" aria-hidden="true">arrow_outward</span></a></div>
+        </article>
+
+        <article class="svc__panel" role="tabpanel" id="p-bi" aria-labelledby="t-bi" tabindex="0" hidden>
+          <div class="svc__kicker"><span class="ms" aria-hidden="true">insights</span>Data analytics &amp; BI</div>
+          <h3>Tus números, claros y al día, sin armar reportes.</h3>
+          <p>Extraemos, limpiamos y conectamos tus datos para convertirlos en dashboards en tiempo real y modelos predictivos. Decide con lo que está pasando hoy, no con lo del mes pasado.</p>
+          <div class="svc__cols">
+            <div><h4>Qué recibes</h4><ul class="ticks"><li>Integración y limpieza de fuentes</li><li>Dashboards en Power BI o Tableau</li><li>Indicadores definidos contigo</li><li>Modelos predictivos con Python y SQL</li></ul></div>
+            <div><h4>Para quién</h4><p class="ideal"><b>Ideal si</b> cada reporte mensual te toma días o tienes datos en varios sistemas que no se hablan.</p><div class="chips"><span>Power BI</span><span>Tableau</span><span>Python · SQL</span></div></div>
+          </div>
+          <div class="svc__foot"><a class="btn btn--primary btn--sm" href="#contacto" data-calendly>Ordenar mis datos</a><a class="link-arrow" href="data-analytics.html">Ver el servicio completo <span class="ms" aria-hidden="true">arrow_outward</span></a></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CASOS =================
+     Escenarios ilustrativos. Reemplázalos por casos reales (cliente,
+     cifras verificadas, cita) cuando tengas autorización para publicarlos. -->
+<section class="section" id="casos">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Así se ve en la práctica</span>
+      <h2 class="h2">Proyectos típicos que resolvemos.</h2>
+    </div>
+    <div class="cases">
+      <article class="case case--big rv">
+        <span class="case__tag">Servicios de salud · Clínica</span>
+        <h3>De una recepcionista saturada a citas que se agendan solas.</h3>
+        <p style="color:var(--muted)">Los pacientes escriben por WhatsApp a toda hora. Un asistente con IA responde dudas frecuentes, ofrece horarios reales y confirma la cita; el equipo solo atiende los casos que necesitan a una persona.</p>
+        <div class="ba">
+          <div class="before"><b>Antes</b>Mensajes sin responder fuera de horario y agenda en papel.</div>
+          <div class="after"><b>Después</b>Respuesta inmediata, recordatorios automáticos y menos inasistencias.</div>
+        </div>
+        <p class="case__svc">Combina <a href="chatbots.html">ChatBots</a> + <a href="automatizacion.html">Automatización</a></p>
+      </article>
+      <article class="case rv">
+        <span class="case__tag">Distribuidora · Ventas B2B</span>
+        <h3>El reporte de ventas que tomaba tres días, ahora se mira en vivo.</h3>
+        <div class="ba">
+          <div class="before"><b>Antes</b>Excel consolidado a mano cada mes.</div>
+          <div class="after"><b>Después</b>Dashboard diario por vendedor, zona y producto.</div>
+        </div>
+        <p class="case__svc"><a href="data-analytics.html">Data Analytics &amp; BI</a></p>
+      </article>
+      <article class="case rv">
+        <span class="case__tag">E-commerce · Marca propia</span>
+        <h3>Una landing que por fin dice qué anuncio vende.</h3>
+        <div class="ba">
+          <div class="before"><b>Antes</b>Sitio lento y campañas sin medición clara.</div>
+          <div class="after"><b>Después</b>Página rápida, eventos medidos y leads directo al CRM.</div>
+        </div>
+        <p class="case__svc"><a href="landing-pages.html">Landing Pages &amp; Web</a></p>
+      </article>
+    </div>
+    <p class="disclaimer">Escenarios representativos del tipo de proyecto que realizamos. En la llamada te mostramos ejemplos aplicados a tu sector.</p>
+  </div>
+</section>
+
+<!-- ================= PROCESO ================= -->
+<section class="section" id="proceso" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head sec-head--split rv">
+      <div>
+        <span class="eyebrow">Cómo trabajamos</span>
+        <h2 class="h2" style="margin-top:18px">Del primer café al sistema en producción.</h2>
+      </div>
+      <p class="lead">Un proceso corto y transparente. Sabes qué se hace, cuánto cuesta y cuándo lo tendrás antes de invertir un sol, peso o dólar.</p>
+    </div>
+    <ol class="steps" style="list-style:none;margin:0;padding:0">
+      <li class="step rv"><span class="step__when">Paso 1 · Gratis</span><h3>Diagnóstico</h3><p>En 30 minutos entendemos tu negocio, tus cuellos de botella y lo que quieres lograr.</p><p class="step__out"><span>Sales con:</span> claridad sobre por dónde empezar.</p></li>
+      <li class="step rv"><span class="step__when">Paso 2</span><h3>Propuesta</h3><p>Diseñamos la solución y te enviamos alcance, plazos y precio cerrado. Sin letra chica.</p><p class="step__out"><span>Sales con:</span> un plan y un número concreto.</p></li>
+      <li class="step rv"><span class="step__when">Paso 3</span><h3>Construcción</h3><p>Trabajamos en entregas cortas. Ves avances reales y das feedback en cada etapa.</p><p class="step__out"><span>Sales con:</span> versiones funcionando, no promesas.</p></li>
+      <li class="step rv"><span class="step__when">Paso 4</span><h3>Lanzamiento y mejora</h3><p>Desplegamos, capacitamos a tu equipo y medimos resultados para seguir optimizando.</p><p class="step__out"><span>Sales con:</span> un sistema vivo y un equipo que sabe usarlo.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= POR QUÉ XCALE ================= -->
+<section class="section why" id="por-que">
+  <div class="wrap why__grid">
+    <div class="why__sticky rv">
+      <span class="eyebrow">Por qué Xcale</span>
+      <h2 class="h2">Tecnología seria, trato cercano.</h2>
+      <p class="lead">Hablamos tu idioma —el de tu negocio, no el de los programadores— y nos medimos por los resultados que ves en tu operación.</p>
+      <p class="quote">“Si no podemos explicarte en una frase qué ganas con un proyecto, no te lo proponemos.”</p>
+      <div><a class="btn btn--primary" href="#contacto" data-calendly>Agendar diagnóstico gratis <span class="ms" aria-hidden="true">arrow_forward</span></a></div>
+    </div>
+    <div class="why__list">
+      <div class="why__item rv"><span class="ms" aria-hidden="true">hub</span><div><h3>Un solo equipo para todo</h3><p>Software, IA, web y datos bajo el mismo techo. Las piezas se diseñan para funcionar juntas desde el día uno.</p></div></div>
+      <div class="why__item rv"><span class="ms" aria-hidden="true">request_quote</span><div><h3>Precio cerrado y alcance claro</h3><p>Sabes cuánto pagas y qué recibes antes de empezar. Sin horas sorpresa ni facturas infladas.</p></div></div>
+      <div class="why__item rv"><span class="ms" aria-hidden="true">key</span><div><h3>Lo que construimos es tuyo</h3><p>Te entregamos el código, los accesos y la documentación. No quedas atado a nosotros.</p></div></div>
+      <div class="why__item rv"><span class="ms" aria-hidden="true">forum</span><div><h3>En español y en tu horario</h3><p>Equipo latinoamericano, comunicación directa por WhatsApp o videollamada y respuestas rápidas.</p></div></div>
+      <div class="why__item rv"><span class="ms" aria-hidden="true">shield_lock</span><div><h3>Seguridad y buenas prácticas</h3><p>Tus datos y los de tus clientes se tratan con criterios de privacidad y seguridad desde el diseño.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MODELOS ================= -->
+<section class="section" id="modelos">
+  <div class="wrap">
+    <div class="sec-head sec-head--split rv">
+      <div>
+        <span class="eyebrow">Formas de trabajar</span>
+        <h2 class="h2" style="margin-top:18px">Empieza pequeño. Escala cuando funcione.</h2>
+      </div>
+      <p class="lead">Cada negocio es distinto, por eso cotizamos a medida. Estas son las tres formas en que solemos trabajar.</p>
+    </div>
+    <div class="plans">
+      <article class="plan rv">
+        <span class="plan__name">Para empezar</span>
+        <h3>Diagnóstico</h3>
+        <p class="plan__price">Gratis<small>Videollamada de 30 minutos</small></p>
+        <p>Revisamos tu situación y te decimos con honestidad qué haríamos primero, aunque no trabajes con nosotros.</p>
+        <ul class="ticks"><li>Análisis de tu caso</li><li>Oportunidades priorizadas</li><li>Recomendación de siguiente paso</li></ul>
+        <a class="btn btn--ghost btn--block" href="#contacto" data-calendly>Agendar llamada</a>
+      </article>
+      <article class="plan plan--pick rv">
+        <span class="plan__badge">El más elegido</span>
+        <span class="plan__name">Proyecto</span>
+        <h3>Llave en mano</h3>
+        <p class="plan__price">Precio cerrado<small>Según alcance, definido en la propuesta</small></p>
+        <p>Diseñamos, construimos y lanzamos una solución completa: un chatbot, una landing, un sistema o un dashboard.</p>
+        <ul class="ticks"><li>Alcance, plazos y precio fijos</li><li>Entregas por etapas</li><li>Capacitación y documentación</li><li>Soporte post-lanzamiento</li></ul>
+        <a class="btn btn--primary btn--block" href="#contacto" data-calendly>Cotizar mi proyecto</a>
+      </article>
+      <article class="plan rv">
+        <span class="plan__name">Continuo</span>
+        <h3>Equipo mensual</h3>
+        <p class="plan__price">Plan mensual<small>Horas y prioridades a tu medida</small></p>
+        <p>Un equipo de ingeniería y datos dedicado a mejorar tu operación mes a mes, sin contratar internamente.</p>
+        <ul class="ticks"><li>Roadmap compartido</li><li>Mejoras y nuevas automatizaciones</li><li>Mantenimiento y monitoreo</li></ul>
+        <a class="btn btn--ghost btn--block" href="#contacto" data-calendly>Conversemos</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section" id="faq" style="padding-top:0">
+  <div class="wrap faq__grid">
+    <div class="rv">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2 class="h2" style="margin-top:18px">Lo que suelen preguntarnos.</h2>
+      <p class="lead" style="margin-top:22px">¿Tienes otra duda? Pregúntala en la llamada o déjanos tus datos y te escribimos.</p>
+    </div>
+    <div class="faq__list">
+      <details class="qa"><summary>¿Cuánto cuesta un proyecto?<span class="ms" aria-hidden="true">add</span></summary><p class="qa__a">Depende del alcance. Tras el diagnóstico gratuito te enviamos una propuesta con alcance, plazos y precio cerrado, para que decidas con toda la información. Si el presupuesto es ajustado, te proponemos empezar por la pieza que más retorno da.</p></details>
+      <details class="qa"><summary>¿Cuánto tiempo toma?<span class="ms" aria-hidden="true">add</span></summary><p class="qa__a">Lo definimos en la propuesta según lo que necesites. Trabajamos en entregas cortas, así que verás avances funcionando desde las primeras semanas, no solo al final.</p></details>
+      <details class="qa"><summary>No sé nada de tecnología, ¿es un problema?<span class="ms" aria-hidden="true">add</span></summary><p class="qa__a">Para nada. La mayoría de nuestros clientes son dueños de negocio y equipos no técnicos. Te explicamos todo en lenguaje claro y nos encargamos de la parte técnica de principio a fin.</p></details>
+      <details class="qa"><summary>¿El código y los datos son míos?<span class="ms" aria-hidden="true">add</span></summary><p class="qa__a">Sí. Al terminar te entregamos el código, los accesos y la documentación. Tus datos siguen siendo tuyos en todo momento.</p></details>
+      <details class="qa"><summary>¿Trabajan con empresas fuera de mi país?<span class="ms" aria-hidden="true">add</span></summary><p class="qa__a">Sí. Trabajamos de forma remota con empresas de toda Latinoamérica, con reuniones por videollamada y comunicación directa por WhatsApp.</p></details>
+      <details class="qa"><summary>¿Qué pasa después del lanzamiento?<span class="ms" aria-hidden="true">add</span></summary><p class="qa__a">Incluimos un periodo de soporte para ajustes. Si quieres seguir mejorando, puedes pasar a un plan mensual con mantenimiento, monitoreo y nuevas funcionalidades.</p></details>
+      <details class="qa"><summary>¿Es seguro usar IA con la información de mi empresa?<span class="ms" aria-hidden="true">add</span></summary><p class="qa__a">Diseñamos cada solución con criterios de privacidad: definimos qué datos usa la IA, quién accede a ellos y dónde se almacenan. Si tu sector tiene requisitos especiales, los incorporamos desde el inicio.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACTO ================= -->
+<section class="section contact" id="contacto" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact__box rv">
+      <div class="contact__pitch">
+        <span class="eyebrow">Siguiente paso</span>
+        <h2>Cuéntanos qué te quita tiempo.</h2>
+        <p class="lead">En 30 minutos te decimos qué automatizarías primero y cuánto podrías ganar. Sin costo y sin compromiso.</p>
+        <ul class="ticks">
+          <li>Llamada con alguien que entiende de negocio y de tecnología</li>
+          <li>Ideas concretas que puedes aplicar aunque no trabajemos juntos</li>
+          <li>Propuesta con precio cerrado si decides avanzar</li>
+        </ul>
+        <div><a class="btn btn--primary" href="#contacto" data-calendly>Elegir horario <span class="ms" aria-hidden="true">calendar_month</span></a></div>
+        <p class="contact__alt">¿Prefieres escribir? <a href="mailto:hola@xcale.agency">hola@xcale.agency</a></p>
+      </div>
+
+      <div class="contact__form">
+        <h3>¿Prefieres que te contactemos?</h3>
+        <p>Déjanos tus datos y te escribimos en menos de un día hábil.</p>
+        <form id="lead-form" novalidate>
+          <div class="row2">
+            <div class="field"><label for="lf-nombre">Nombre</label><input id="lf-nombre" name="nombre" type="text" required autocomplete="name" placeholder="Tu nombre" aria-describedby="e-nombre"/><span class="field__err" id="e-nombre"></span></div>
+            <div class="field"><label for="lf-email">Email</label><input id="lf-email" name="email" type="email" required autocomplete="email" placeholder="tu@correo.com" aria-describedby="e-email"/><span class="field__err" id="e-email"></span></div>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="lf-whatsapp">WhatsApp <span>(opcional)</span></label><input id="lf-whatsapp" name="whatsapp" type="tel" autocomplete="tel" placeholder="+51 987 654 321"/></div>
+            <div class="field"><label for="lf-empresa">Empresa <span>(opcional)</span></label><input id="lf-empresa" name="empresa" type="text" autocomplete="organization" placeholder="Nombre de tu empresa"/></div>
+          </div>
+          <div class="field"><label for="lf-servicio">¿Qué te interesa?</label>
+            <select id="lf-servicio" name="servicio">
+              <option value="">Aún no lo sé, quiero orientación</option>
+              <option>Software a Medida</option>
+              <option>ChatBots Inteligentes</option>
+              <option>Landing Pages &amp; Web</option>
+              <option>Automatización &amp; Diagnóstico</option>
+              <option>IA &amp; Consultoría</option>
+              <option>Data Analytics &amp; BI</option>
+            </select>
+          </div>
+          <div class="field"><label for="lf-mensaje">Cuéntanos brevemente <span>(opcional)</span></label><textarea id="lf-mensaje" name="mensaje" rows="3" placeholder="Ej.: perdemos clientes por no responder WhatsApp a tiempo"></textarea></div>
+          <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"/>
+          <input type="hidden" name="origen" value="index.html"/>
+          <button type="submit" class="btn btn--primary btn--block">Quiero que me contacten <span class="ms" aria-hidden="true">send</span></button>
+          <p id="lead-status" class="form-status" role="status" aria-live="polite"></p>
+          <p class="form-legal">Usamos tus datos solo para responder tu consulta. Nada de spam.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div class="foot__brand">
+        <img src="xcale-logo.webp" alt="Xcale Agency" width="300" height="224" loading="lazy"/>
+        <p>Software, IA y automatización para que las PYMEs de Latinoamérica crezcan sin multiplicar el trabajo manual.</p>
+      </div>
+      <div><h4>Servicios</h4><ul><li><a href="desarrollo-software.html">Software a Medida</a></li><li><a href="chatbots.html">ChatBots Inteligentes</a></li><li><a href="landing-pages.html">Landing Pages &amp; Web</a></li></ul></div>
+      <div><h4>Soluciones</h4><ul><li><a href="automatizacion.html">Automatización &amp; Diagnóstico</a></li><li><a href="consultoria-ai.html">IA &amp; Consultoría</a></li><li><a href="data-analytics.html">Data Analytics &amp; BI</a></li></ul></div>
+      <div><h4>Empresa</h4><ul><li><a href="#proceso">Cómo trabajamos</a></li><li><a href="#faq">Preguntas frecuentes</a></li><li><a href="#contacto">Contacto</a></li><li><a href="mailto:hola@xcale.agency">hola@xcale.agency</a></li></ul></div>
+    </div>
+    <div class="foot__base">
+      <span>© <span id="yr">2026</span> Xcale Agency. Todos los derechos reservados.</span>
+      <span><a href="#">Política de Privacidad</a> · <a href="#">Términos del Servicio</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- CTA fija en móvil -->
+<div class="mbar" id="mbar">
+  <a class="btn btn--primary" href="#contacto" data-calendly>Diagnóstico gratis</a>
+  <a class="btn btn--ghost" href="#contacto" aria-label="Ir al formulario de contacto">Escribir</a>
+</div>
+
 <script>
-(function(){
+(function () {
   var CAL = 'https://calendly.com/contacto-xcale/30min';
-  // Delegación: cualquier enlace con [data-calendly] o cuyo texto sea
-  // "Agendar…", "Agenda…", "Empezar" o "Solicitar demo" abre el popup.
-  // Si el widget aún no cargó, el href original (#contacto) actúa de respaldo.
-  document.addEventListener('click', function(e){
-    var a = e.target.closest('a');
-    if (!a) return;
-    var txt = (a.textContent || '').toLowerCase();
-    var match = a.hasAttribute('data-calendly') || /\bagenda(r)?\b|\bempezar\b|solicitar\s+demo/.test(txt);
-    if (match && window.Calendly) {
-      e.preventDefault();
-      window.Calendly.initPopupWidget({ url: CAL });
-    }
+  // Endpoint de Apps Script (Google Sheets). Si redespliegas con implementación NUEVA, pega aquí la URL.
+  window.LEADS_ENDPOINT = 'https://script.google.com/a/macros/xcale.lat/s/AKfycbzzwCIv9MGLMDbACQlGDJ7qbnKYdC451J43zZugUr4lK13CnK4H0FbcSXb0n93FgbaS/exec';
+
+  // Calendly: popup en enlaces [data-calendly]; si el widget no cargó, el href (#contacto) es el respaldo.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[data-calendly]');
+    if (a && window.Calendly) { e.preventDefault(); closeDrawer(); window.Calendly.initPopupWidget({ url: CAL }); }
+  });
+
+  // Nav al hacer scroll + barra móvil
+  var nav = document.getElementById('nav'), mbar = document.getElementById('mbar'), contact = document.getElementById('contacto');
+  function onScroll() {
+    var y = window.scrollY;
+    nav.classList.toggle('is-scrolled', y > 16);
+    var cTop = contact.getBoundingClientRect().top;
+    mbar.classList.toggle('is-on', y > 600 && cTop > window.innerHeight * 0.6);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // Drawer móvil
+  var drawer = document.getElementById('drawer'), opener = document.querySelector('[data-drawer-open]');
+  function openDrawer() { drawer.classList.add('is-open'); drawer.setAttribute('aria-hidden', 'false'); opener.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; drawer.querySelector('[data-drawer-close].nav__burger').focus(); }
+  function closeDrawer() { if (!drawer.classList.contains('is-open')) return; drawer.classList.remove('is-open'); drawer.setAttribute('aria-hidden', 'true'); opener.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; opener.focus(); }
+  opener.addEventListener('click', openDrawer);
+  drawer.querySelectorAll('[data-drawer-close]').forEach(function (b) { b.addEventListener('click', closeDrawer); });
+  drawer.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', closeDrawer); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeDrawer(); });
+
+  // Tabs de servicios (ARIA, flechas de teclado)
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.svc__tab'));
+  function select(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab, p = document.getElementById(t.getAttribute('aria-controls'));
+      t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; p.hidden = !on;
+      if (on) { p.classList.remove('is-in'); void p.offsetWidth; p.classList.add('is-in'); }
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () {
+      select(t);
+      if (window.innerWidth < 980) document.getElementById(t.getAttribute('aria-controls')).scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    t.addEventListener('keydown', function (e) {
+      var k = e.key, n = null;
+      if (k === 'ArrowDown' || k === 'ArrowRight') n = tabs[(i + 1) % tabs.length];
+      if (k === 'ArrowUp' || k === 'ArrowLeft') n = tabs[(i - 1 + tabs.length) % tabs.length];
+      if (k === 'Home') n = tabs[0]; if (k === 'End') n = tabs[tabs.length - 1];
+      if (n) { e.preventDefault(); select(n, true); }
+    });
+  });
+
+  // Reveal al entrar en pantalla + animación del flujo
+  var flow = document.getElementById('flow');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    document.querySelectorAll('.rv').forEach(function (el) { io.observe(el); });
+  } else { document.querySelectorAll('.rv').forEach(function (el) { el.classList.add('is-in'); }); }
+  requestAnimationFrame(function () { flow.classList.add('is-on'); });
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Formulario -> Google Sheets (validación inline)
+  var form = document.getElementById('lead-form'), status = document.getElementById('lead-status');
+  function setErr(input, msg) { var e = document.getElementById('e-' + input.name); input.setAttribute('aria-invalid', msg ? 'true' : 'false'); if (e) e.textContent = msg || ''; }
+  function validate() {
+    var ok = true, n = form.nombre, m = form.email;
+    if (!n.value.trim()) { setErr(n, 'Escribe tu nombre.'); ok = false; } else setErr(n, '');
+    if (!m.value.trim()) { setErr(m, 'Necesitamos tu email para responderte.'); ok = false; }
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m.value.trim())) { setErr(m, 'Revisa el email, parece incompleto.'); ok = false; }
+    else setErr(m, '');
+    return ok;
+  }
+  [form.nombre, form.email].forEach(function (i) { i.addEventListener('blur', function () { if (i.value) validate(); }); });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (form.website.value) return; // honeypot
+    if (!validate()) { (form.querySelector('[aria-invalid="true"]') || form.nombre).focus(); return; }
+    var btn = form.querySelector('button[type="submit"]'), label = btn.innerHTML;
+    btn.disabled = true; btn.textContent = 'Enviando…'; status.textContent = ''; status.style.color = '';
+    // El Apps Script guarda columnas fijas: el servicio elegido viaja dentro de "mensaje".
+    var data = new URLSearchParams(new FormData(form)), svc = data.get('servicio');
+    if (svc) data.set('mensaje', '[' + svc + '] ' + (data.get('mensaje') || ''));
+    fetch(window.LEADS_ENDPOINT, { method: 'POST', mode: 'no-cors', body: data })
+      .then(function () { form.reset(); status.style.color = 'var(--primary)'; status.textContent = '¡Gracias! Recibimos tus datos. Te escribimos muy pronto.'; })
+      .catch(function () { status.style.color = 'var(--error)'; status.textContent = 'No se pudo enviar. Escríbenos a hola@xcale.agency o inténtalo de nuevo.'; })
+      .then(function () { btn.disabled = false; btn.innerHTML = label; });
   });
 })();
 </script>
-</head>
-<body class="text-on-surface bg-background antialiased selection:bg-primary-container selection:text-on-primary-container">
-<!-- TopNavBar -->
-<nav class="bg-background/70 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/10 shadow-sm transition duration-300" id="top-nav">
-<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
-<a class="flex items-center cursor-pointer hover:opacity-80 transition-opacity duration-300" href="#top">
-<img alt="Xcale Agency" class="h-10 w-auto" loading="eager" fetchpriority="high" decoding="async" width="300" height="224" src="xcale-logo.webp"/>
-</a>
-<div class="hidden md:flex gap-8 items-center font-label-md text-label-md uppercase tracking-wider">
-<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#top">Inicio</a>
-<div class="relative group">
-<button class="flex items-center gap-1 text-primary hover:opacity-80 transition-opacity duration-300 uppercase tracking-wider">Servicios
-<span aria-hidden="true" class="material-symbols-outlined text-lg">expand_more</span>
-</button>
-<div class="absolute left-1/2 -translate-x-1/2 top-full pt-4 hidden group-hover:block z-50">
-<div class="w-72 bg-surface-container-high border border-outline-variant/30 rounded-xl p-2 shadow-2xl flex flex-col normal-case tracking-normal">
-<a class="px-4 py-2.5 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors flex items-center gap-3 text-sm font-semibold" href="desarrollo-software.html"><span aria-hidden="true" class="material-symbols-outlined text-primary text-xl">code</span>Software a Medida</a>
-<a class="px-4 py-2.5 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors flex items-center gap-3 text-sm font-semibold" href="chatbots.html"><span aria-hidden="true" class="material-symbols-outlined text-primary text-xl">smart_toy</span>ChatBots Inteligentes</a>
-<a class="px-4 py-2.5 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors flex items-center gap-3 text-sm font-semibold" href="landing-pages.html"><span aria-hidden="true" class="material-symbols-outlined text-primary text-xl">trending_up</span>Landing Pages &amp; Web</a>
-<a class="px-4 py-2.5 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors flex items-center gap-3 text-sm font-semibold" href="automatizacion.html"><span aria-hidden="true" class="material-symbols-outlined text-primary text-xl">tune</span>Automatización &amp; Diagnóstico</a>
-<a class="px-4 py-2.5 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors flex items-center gap-3 text-sm font-semibold" href="consultoria-ai.html"><span aria-hidden="true" class="material-symbols-outlined text-primary text-xl">model_training</span>IA &amp; Consultoría</a>
-<a class="px-4 py-2.5 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors flex items-center gap-3 text-sm font-semibold" href="data-analytics.html"><span aria-hidden="true" class="material-symbols-outlined text-primary text-xl">insights</span>Data Analytics &amp; BI</a>
-</div>
-</div>
-</div>
-<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#contacto">Contacto</a>
-</div>
-<a class="hidden md:block bg-primary-container hover:bg-primary text-on-primary-container hover:text-on-primary font-label-md text-label-md uppercase tracking-wider px-6 py-3 rounded-lg transition duration-300 hover:shadow-[0_0_15px_rgba(30,125,184,0.5)]" href="#contacto">
-                Empezar
-            </a>
-<button aria-label="Abrir menú" aria-controls="mobile-menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center min-w-[44px] min-h-[44px] text-on-surface" onclick="toggleMobileMenu()">
-<span aria-hidden="true" class="material-symbols-outlined text-3xl">menu</span>
-</button>
-</div>
-</nav>
-<!-- Ambient Glows -->
-<div class="fixed top-0 left-0 w-[800px] h-[800px] bg-primary-container/5 rounded-full blur-[120px] pointer-events-none -translate-x-1/2 -translate-y-1/2 z-0"></div>
-<div class="fixed bottom-0 right-0 w-[600px] h-[600px] bg-inverse-primary/5 rounded-full blur-[100px] pointer-events-none translate-x-1/3 translate-y-1/3 z-0"></div>
-<main class="relative z-10" id="top">
-<!-- Hero Section -->
-<header class="relative pt-40 pb-32 px-margin-mobile md:px-margin-desktop overflow-hidden bg-grid-pattern">
-<div class="absolute inset-0 z-0 opacity-[0.08] pointer-events-none">
-<div class="absolute top-1/4 left-1/4 w-96 h-96 bg-primary-container rounded-full mix-blend-screen filter blur-[100px]"></div>
-<div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-inverse-primary rounded-full mix-blend-screen filter blur-[100px] delay-1000"></div>
-</div>
-<div class="max-w-container-max mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
-<div class="lg:col-span-7 space-y-8">
-<div class="inline-flex items-center gap-2 bg-primary-container/20 border border-primary-container/50 px-4 py-1.5 rounded-full">
-<span class="w-2 h-2 rounded-full bg-primary"></span>
-<span class="font-label-md text-label-md text-primary uppercase tracking-wider">Soluciones de Ingeniería de Precisión</span>
-</div>
-<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface text-glow">
-                    Ingeniería digital que <span class="gradient-text">escala su negocio</span>
-</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
-                    Una sola agencia para todo su stack: software a medida, IA conversacional, landing pages de alta conversión, automatización de procesos, consultoría de inteligencia artificial y Business Intelligence. Robusto, escalable y preparado para el futuro.
-                </p>
-<div class="flex flex-wrap gap-4 pt-4">
-<a class="bg-primary hover:bg-primary-fixed text-on-primary font-label-md text-label-md uppercase tracking-wider px-8 py-4 rounded-lg transition duration-300 shadow-[0_0_20px_rgba(146,204,255,0.2)] hover:shadow-[0_0_30px_rgba(146,204,255,0.4)] flex items-center gap-2" href="#contacto">
-                        Agendar Consulta
-                        <span aria-hidden="true" class="material-symbols-outlined">arrow_forward</span>
-</a>
-<a class="border border-outline hover:border-primary text-on-surface hover:text-primary font-label-md text-label-md uppercase tracking-wider px-8 py-4 rounded-lg transition-colors duration-300" href="#servicios">
-                        Explorar Servicios
-                    </a>
-</div>
-<!-- Hero stats strip -->
-<div class="grid grid-cols-3 gap-4 pt-8 max-w-xl">
-<div>
-<div class="font-headline-lg text-headline-lg text-primary text-glow">+340%</div>
-<div class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">Conversión media</div>
-</div>
-<div>
-<div class="font-headline-lg text-headline-lg text-primary text-glow">24/7</div>
-<div class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">Soporte con IA</div>
-</div>
-<div>
-<div class="font-headline-lg text-headline-lg text-primary text-glow">98/100</div>
-<div class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">Lighthouse</div>
-</div>
-</div>
-</div>
-<!-- Hero Visual -->
-<div class="lg:col-span-5 relative h-[420px] hidden lg:flex items-center justify-center rounded-xl overflow-hidden glass-panel milled-edge group">
-<div class="absolute inset-0 bg-gradient-to-br from-surface-container/50 to-surface-container-lowest/50 z-0"></div>
-<div class="relative z-10 text-center space-y-4">
-<span aria-hidden="true" class="material-symbols-outlined text-[90px] text-primary opacity-80 group-hover:scale-110 transition-transform duration-500" style="font-variation-settings: 'wght' 200;">hub</span>
-<p class="font-label-md text-label-md text-primary uppercase tracking-widest opacity-90">Sistema en Línea</p>
-</div>
-<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 bg-primary/20 rounded-full blur-[50px] z-0"></div>
-</div>
-</div>
-</header>
-<!-- Servicios (los 6 features) -->
-<section class="py-32 px-margin-mobile md:px-margin-desktop bg-surface-container-lowest/50 relative" id="servicios">
-<div class="max-w-container-max mx-auto space-y-16">
-<div class="text-center max-w-2xl mx-auto space-y-4">
-<span class="font-label-md text-label-md text-primary uppercase tracking-wider">Nuestros Servicios</span>
-<h2 class="font-headline-xl text-headline-xl text-on-surface">Un ecosistema completo de soluciones</h2>
-<p class="font-body-md text-body-md text-on-surface-variant">Seis disciplinas que se integran perfectamente en su operación. Explore cada servicio en detalle.</p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[minmax(300px,auto)]">
-<!-- Software a Medida (large) -->
-<a class="md:col-span-2 glass-panel milled-edge rounded-xl p-8 flex flex-col justify-between hover:-translate-y-1 transition-transform duration-300 glow-effect group relative overflow-hidden" href="desarrollo-software.html">
-<div class="absolute right-0 top-0 bottom-0 w-1/2 bg-gradient-to-l from-primary/10 to-transparent pointer-events-none"></div>
-<div class="flex items-start justify-between relative z-10">
-<div class="space-y-3">
-<span aria-hidden="true" class="material-symbols-outlined text-primary text-4xl">code</span>
-<h3 class="font-headline-lg text-headline-lg">Desarrollo de Software a Medida</h3>
-</div>
-<span aria-hidden="true" class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">arrow_outward</span>
-</div>
-<div class="relative z-10 space-y-3">
-<p class="font-body-md text-body-md text-on-surface-variant max-w-lg">Arquitecturas digitales robustas, escalables y seguras. Transformamos su visión empresarial en software de alto rendimiento.</p>
-<div class="flex flex-wrap gap-2">
-<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface text-xs font-label-md">APIs</span>
-<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface text-xs font-label-md">Escalabilidad</span>
-<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface text-xs font-label-md">Seguridad</span>
-</div>
-</div>
-</a>
-<!-- ChatBots -->
-<a class="glass-panel milled-edge rounded-xl p-8 flex flex-col justify-between hover:-translate-y-1 transition-transform duration-300 glow-effect group" href="chatbots.html">
-<div class="flex items-start justify-between">
-<span aria-hidden="true" class="material-symbols-outlined text-primary text-4xl">smart_toy</span>
-<span aria-hidden="true" class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">arrow_outward</span>
-</div>
-<div class="space-y-2">
-<h3 class="font-headline-lg text-[24px] font-semibold leading-tight">ChatBots Inteligentes</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Asistentes virtuales con NLP. Soporte 24/7, omnicanal e integración CRM.</p>
-</div>
-</a>
-<!-- Landing Pages -->
-<a class="glass-panel milled-edge rounded-xl p-8 flex flex-col justify-between hover:-translate-y-1 transition-transform duration-300 glow-effect group" href="landing-pages.html">
-<div class="flex items-start justify-between">
-<span aria-hidden="true" class="material-symbols-outlined text-tertiary text-4xl">trending_up</span>
-<span aria-hidden="true" class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">arrow_outward</span>
-</div>
-<div class="space-y-2">
-<h3 class="font-headline-lg text-[24px] font-semibold leading-tight">Landing Pages &amp; Web</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Máquinas de conversión. Velocidad extrema, SEO técnico y copywriting persuasivo.</p>
-</div>
-</a>
-<!-- Automatización -->
-<a class="glass-panel milled-edge rounded-xl p-8 flex flex-col justify-between hover:-translate-y-1 transition-transform duration-300 glow-effect group" href="automatizacion.html">
-<div class="flex items-start justify-between">
-<span aria-hidden="true" class="material-symbols-outlined text-primary text-4xl">tune</span>
-<span aria-hidden="true" class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">arrow_outward</span>
-</div>
-<div class="space-y-2">
-<h3 class="font-headline-lg text-[24px] font-semibold leading-tight">Automatización &amp; Diagnóstico</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Auditoría, optimización y RPA. Eliminamos fricciones y liberamos capital humano.</p>
-</div>
-</a>
-<!-- Consultoría AI (large) -->
-<a class="md:col-span-2 glass-panel milled-edge rounded-xl p-8 flex flex-col justify-between hover:-translate-y-1 transition-transform duration-300 glow-effect group relative overflow-hidden" href="consultoria-ai.html">
-<div class="absolute right-0 top-0 bottom-0 w-1/2 bg-gradient-to-l from-primary/10 to-transparent pointer-events-none"></div>
-<div class="flex items-start justify-between relative z-10">
-<div class="space-y-3">
-<span aria-hidden="true" class="material-symbols-outlined text-primary text-4xl">model_training</span>
-<h3 class="font-headline-lg text-headline-lg">IA &amp; Consultoría</h3>
-</div>
-<span aria-hidden="true" class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">arrow_outward</span>
-</div>
-<div class="relative z-10 space-y-3">
-<p class="font-body-md text-body-md text-on-surface-variant max-w-lg">AI Readiness, roadmap estratégico y Proof of Concept. Machine Learning, Computer Vision y LLMs a medida con ética y seguridad.</p>
-<div class="flex flex-wrap gap-2">
-<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface text-xs font-label-md">LLMs</span>
-<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface text-xs font-label-md">ML Predictivo</span>
-<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface text-xs font-label-md">Computer Vision</span>
-</div>
-</div>
-</a>
-</div>
-<!-- Data Analytics & BI (full width, snug banner) -->
-<a class="glass-panel milled-edge rounded-xl p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6 mt-6 hover:-translate-y-1 transition-transform duration-300 glow-effect group relative overflow-hidden" href="data-analytics.html">
-<div class="absolute -right-10 -top-10 w-60 h-60 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
-<div class="relative z-10 flex items-start gap-6">
-<span aria-hidden="true" class="material-symbols-outlined text-primary text-4xl">insights</span>
-<div class="space-y-2 max-w-2xl">
-<h3 class="font-headline-lg text-headline-lg">Data Analytics &amp; Business Intelligence</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Transformamos datos crudos en decisiones estratégicas: extracción, limpieza, visualización y predicción. Dashboards en tiempo real con PowerBI, Tableau, Python y SQL avanzado.</p>
-</div>
-</div>
-<span aria-hidden="true" class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors relative z-10 self-start md:self-center">arrow_outward</span>
-</a>
-</div>
-</section>
-<!-- Proceso / Por qué Xcale -->
-<section class="py-32 px-margin-mobile md:px-margin-desktop relative" id="proceso">
-<div class="max-w-container-max mx-auto space-y-16">
-<div class="text-center max-w-2xl mx-auto space-y-4">
-<span class="font-label-md text-label-md text-primary uppercase tracking-wider">Por qué Xcale</span>
-<h2 class="font-headline-xl text-headline-xl text-on-surface">Precisión en cada fase</h2>
-<p class="font-body-md text-body-md text-on-surface-variant">Una metodología estructurada que garantiza una transformación digital sin interrupciones.</p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
-<div class="glass-panel milled-edge rounded-xl p-8 flex flex-col gap-4 group">
-<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center border border-outline-variant/30 group-hover:border-primary/50 transition-colors">
-<span aria-hidden="true" class="material-symbols-outlined text-primary text-2xl">troubleshoot</span>
-</div>
-<span class="text-surface-variant font-bold text-xl font-headline-lg">01</span>
-<h3 class="font-headline-lg text-headline-lg text-on-surface text-xl">Auditoría</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Mapeo exhaustivo de procesos y análisis de cuellos de botella.</p>
-</div>
-<div class="glass-panel milled-edge rounded-xl p-8 flex flex-col gap-4 group">
-<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center border border-outline-variant/30 group-hover:border-primary/50 transition-colors">
-<span aria-hidden="true" class="material-symbols-outlined text-primary text-2xl">route</span>
-</div>
-<span class="text-surface-variant font-bold text-xl font-headline-lg">02</span>
-<h3 class="font-headline-lg text-headline-lg text-on-surface text-xl">Estrategia</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Hoja de ruta tecnológica alineada con sus objetivos de negocio.</p>
-</div>
-<div class="glass-panel milled-edge rounded-xl p-8 flex flex-col gap-4 group">
-<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center border border-outline-variant/30 group-hover:border-primary/50 transition-colors">
-<span aria-hidden="true" class="material-symbols-outlined text-primary text-2xl">tune</span>
-</div>
-<span class="text-surface-variant font-bold text-xl font-headline-lg">03</span>
-<h3 class="font-headline-lg text-headline-lg text-on-surface text-xl">Ingeniería</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Construcción optimizada con código limpio y arquitectura escalable.</p>
-</div>
-<div class="glass-panel milled-edge rounded-xl p-8 flex flex-col gap-4 group">
-<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center border border-outline-variant/30 group-hover:border-primary/50 transition-colors">
-<span aria-hidden="true" class="material-symbols-outlined text-primary text-2xl">rocket_launch</span>
-</div>
-<span class="text-surface-variant font-bold text-xl font-headline-lg">04</span>
-<h3 class="font-headline-lg text-headline-lg text-on-surface text-xl">Despliegue</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Implementación, monitoreo en tiempo real y ajuste fino continuo.</p>
-</div>
-</div>
-</div>
-</section>
-<!-- Impacto en números -->
-<section class="py-32 px-margin-mobile md:px-margin-desktop bg-surface-container-lowest/80 border-y border-outline-variant/10">
-<div class="max-w-container-max mx-auto text-center space-y-16">
-<h2 class="font-headline-xl text-headline-xl text-on-surface">El impacto en números</h2>
-<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-<div class="p-8 space-y-4 glass-panel milled-edge rounded-xl">
-<div class="font-display-lg text-display-lg text-primary text-glow">+340%</div>
-<div class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">Tasa de conversión</div>
-</div>
-<div class="p-8 space-y-4 glass-panel milled-edge rounded-xl">
-<div class="font-display-lg text-display-lg text-tertiary text-glow">60%</div>
-<div class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">Menos costos de soporte L1</div>
-</div>
-<div class="p-8 space-y-4 glass-panel milled-edge rounded-xl">
-<div class="font-display-lg text-display-lg text-primary text-glow">24/7</div>
-<div class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">Disponibilidad con IA</div>
-</div>
-<div class="p-8 space-y-4 glass-panel milled-edge rounded-xl">
-<div class="font-display-lg text-display-lg text-tertiary text-glow">&lt;1s</div>
-<div class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">Tiempo de carga web</div>
-</div>
-</div>
-</div>
-</section>
-<!-- CTA / Contacto -->
-<section class="py-32 px-margin-mobile md:px-margin-desktop relative overflow-hidden" id="contacto">
-<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-3xl h-64 bg-primary/10 rounded-full blur-[120px] pointer-events-none"></div>
-<div class="max-w-4xl mx-auto text-center space-y-8 relative z-10 glass-panel milled-edge rounded-2xl p-8 md:p-12">
-<h2 class="font-headline-xl text-headline-xl text-on-surface">¿Listo para escalar su operación?</h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant">
-                Hablemos sobre su caso de uso. Analizamos su situación actual y diseñamos una solución estratégica a medida — desde el primer prototipo hasta el despliegue a escala.
-            </p>
-<style>
-        .xc-field{width:100%;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.12);border-radius:0.65rem;padding:0.7rem 0.9rem;color:#e6edf3;font-family:inherit;font-size:0.95rem;transition:border-color .2s,box-shadow .2s}
-        .xc-field::placeholder{color:rgba(230,237,243,0.4)}
-        .xc-field:focus{outline:none;border-color:#92ccff;box-shadow:0 0 0 3px rgba(146,204,255,0.18)}
-        .xc-label{display:block;text-align:left;font-size:0.78rem;letter-spacing:.02em;color:#b9c2cc;margin-bottom:0.3rem}
-        .xc-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
-    </style>
-<div class="grid md:grid-cols-2 gap-8 md:gap-10 items-start text-left mt-4">
-<!-- Camino A: agendar llamada (Calendly) -->
-<div class="flex flex-col gap-4 md:pr-8 md:border-r border-outline-variant/20">
-<h3 class="font-headline-lg text-headline-lg text-on-surface">Agenda una llamada de 30&nbsp;min</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Elige el horario que te acomode y hablamos directo de tu caso. Sin costo y sin compromiso.</p>
-<a data-calendly class="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-fixed text-on-primary font-label-md text-label-md uppercase tracking-wider px-8 py-4 rounded-lg transition duration-300 shadow-[0_0_20px_rgba(146,204,255,0.2)] hover:shadow-[0_0_30px_rgba(146,204,255,0.4)] cursor-pointer" href="#contacto">
-                    Agendar ahora
-                    <span aria-hidden="true" class="material-symbols-outlined">calendar_month</span>
-</a>
-</div>
-<!-- Camino B: dejar datos (formulario -> Google Sheets) -->
-<div class="flex flex-col gap-4">
-<h3 class="font-headline-lg text-headline-lg text-on-surface">¿Prefieres que te contactemos?</h3>
-<form id="lead-form" novalidate class="flex flex-col gap-3">
-<div>
-<label class="xc-label" for="lf-nombre">Nombre*</label>
-<input class="xc-field" id="lf-nombre" name="nombre" type="text" required autocomplete="name" placeholder="Tu nombre"/>
-</div>
-<div>
-<label class="xc-label" for="lf-email">Email*</label>
-<input class="xc-field" id="lf-email" name="email" type="email" required autocomplete="email" placeholder="tu@correo.com"/>
-</div>
-<div>
-<label class="xc-label" for="lf-whatsapp">WhatsApp</label>
-<input class="xc-field" id="lf-whatsapp" name="whatsapp" type="tel" autocomplete="tel" placeholder="+51 987 654 321"/>
-</div>
-<div>
-<label class="xc-label" for="lf-empresa">Empresa <span class="text-on-surface-variant">(opcional)</span></label>
-<input class="xc-field" id="lf-empresa" name="empresa" type="text" autocomplete="organization" placeholder="Nombre de tu empresa"/>
-</div>
-<div>
-<label class="xc-label" for="lf-mensaje">¿Qué necesitas?</label>
-<textarea class="xc-field" id="lf-mensaje" name="mensaje" rows="3" placeholder="Cuéntanos brevemente tu proyecto"></textarea>
-</div>
-<input class="xc-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"/>
-<input type="hidden" name="origen" value="index.html"/>
-<button type="submit" class="mt-1 inline-flex items-center justify-center gap-2 bg-primary-container hover:bg-primary text-on-primary-container hover:text-on-primary font-label-md text-label-md uppercase tracking-wider px-8 py-4 rounded-lg transition duration-300">
-                        Enviar mis datos
-                        <span aria-hidden="true" class="material-symbols-outlined">send</span>
-</button>
-<p id="lead-status" role="status" aria-live="polite" class="font-body-md text-body-md min-h-[1.25rem]"></p>
-</form>
-</div>
-</div>
-<script>
-        // URL del Apps Script (Aplicación web) que guarda los leads en Google Sheets.
-        // Si redespliegas creando una implementación NUEVA, la URL cambia: pégala aquí.  // ← PEGA AQUÍ
-        window.LEADS_ENDPOINT = 'https://script.google.com/a/macros/xcale.lat/s/AKfycbzzwCIv9MGLMDbACQlGDJ7qbnKYdC451J43zZugUr4lK13CnK4H0FbcSXb0n93FgbaS/exec';
-        (function(){
-            var form = document.getElementById('lead-form');
-            if(!form) return;
-            var status = document.getElementById('lead-status');
-            var origen = form.querySelector('input[name="origen"]');
-            if(origen){ origen.value = (location.pathname.split('/').pop() || 'index.html'); }
-
-            form.addEventListener('submit', function(e){
-                e.preventDefault();
-                if(form.website && form.website.value){ return; } // honeypot: bot detectado
-                var btn = form.querySelector('button[type="submit"]');
-                var label = btn ? btn.innerHTML : '';
-                if(btn){ btn.disabled = true; btn.textContent = 'Enviando…'; }
-                status.style.color = '';
-                status.textContent = '';
-
-                var endpoint = window.LEADS_ENDPOINT || '';
-                var data = new URLSearchParams(new FormData(form));
-                fetch(endpoint, { method:'POST', mode:'no-cors', body: data })
-                    .then(function(){
-                        form.reset();
-                        status.style.color = '#92ccff';
-                        status.textContent = '¡Gracias! Recibimos tus datos. Te contactamos muy pronto.';
-                    })
-                    .catch(function(){
-                        status.style.color = '#ffb4ab';
-                        status.textContent = 'No se pudo enviar. Escríbenos a hola@xcale.agency o inténtalo de nuevo.';
-                    })
-                    .then(function(){
-                        if(btn){ btn.disabled = false; btn.innerHTML = label; }
-                    });
-            });
-        })();
-</script>
-</div>
-</section>
-</main>
-<!-- Footer -->
-<footer class="bg-surface-container-lowest w-full py-20 border-t border-outline-variant/10 relative z-10">
-<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
-<div class="col-span-1 md:col-span-1 flex flex-col gap-4">
-<img alt="Xcale Agency" class="h-12 w-auto self-start object-contain" loading="lazy" decoding="async" width="300" height="224" src="xcale-logo.webp"/>
-<p class="text-on-surface-variant font-body-md text-body-md mt-2">
-                    © 2025 Xcale Agency. Todos los derechos reservados. Soluciones de IA con ingeniería de precisión.
-                </p>
-</div>
-<div class="col-span-1 flex flex-col gap-3">
-<h4 class="font-label-md text-label-md text-on-surface uppercase tracking-wider mb-2">Servicios</h4>
-<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer font-body-md text-body-md" href="desarrollo-software.html">Software a Medida</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer font-body-md text-body-md" href="chatbots.html">ChatBots Inteligentes</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer font-body-md text-body-md" href="landing-pages.html">Landing Pages &amp; Web</a>
-</div>
-<div class="col-span-1 flex flex-col gap-3">
-<h4 class="font-label-md text-label-md text-on-surface uppercase tracking-wider mb-2">Soluciones</h4>
-<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer font-body-md text-body-md" href="automatizacion.html">Automatización &amp; Diagnóstico</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer font-body-md text-body-md" href="consultoria-ai.html">IA &amp; Consultoría</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer font-body-md text-body-md" href="data-analytics.html">Data Analytics &amp; BI</a>
-</div>
-<div class="col-span-1 flex flex-col gap-3">
-<h4 class="font-label-md text-label-md text-on-surface uppercase tracking-wider mb-2">Legal</h4>
-<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer font-body-md text-body-md" href="#">Política de Privacidad</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer font-body-md text-body-md" href="#">Términos del Servicio</a>
-</div>
-</div>
-</footer>
-<script>
-        // Nav shadow on scroll
-        window.addEventListener('scroll', () => {
-            const nav = document.getElementById('top-nav');
-            if (window.scrollY > 20) {
-                nav.classList.add('shadow-md');
-                nav.style.backgroundColor = 'rgba(16, 20, 21, 0.85)';
-            } else {
-                nav.classList.remove('shadow-md');
-                nav.style.backgroundColor = 'rgba(16, 20, 21, 0.7)';
-            }
-        });
-    </script>
-<!-- Mobile Menu Overlay -->
-<div class="fixed inset-0 z-[60] hidden md:hidden" id="mobile-menu">
-<div class="absolute inset-0 bg-black/60 backdrop-blur-sm" onclick="toggleMobileMenu()"></div>
-<div class="absolute top-0 right-0 h-full w-80 max-w-[85%] bg-surface-container-lowest border-l border-outline-variant/20 shadow-2xl p-6 flex flex-col gap-1 overflow-y-auto">
-<div class="flex items-center justify-between mb-4">
-<img alt="Xcale Agency" class="h-9 w-auto" loading="lazy" decoding="async" width="300" height="224" src="xcale-logo.webp"/>
-<button aria-label="Cerrar menú" class="text-on-surface-variant hover:text-primary" onclick="toggleMobileMenu()"><span aria-hidden="true" class="material-symbols-outlined text-3xl">close</span></button>
-</div>
-<a class="px-4 py-3 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors flex items-center gap-3 font-semibold" href="index.html"><span aria-hidden="true" class="material-symbols-outlined text-primary">home</span>Inicio</a>
-<p class="px-4 pt-4 pb-1 font-label-md text-label-md uppercase tracking-wider text-outline">Servicios</p>
-<a class="px-4 py-3 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors flex items-center gap-3 font-semibold" href="desarrollo-software.html"><span aria-hidden="true" class="material-symbols-outlined text-primary">code</span>Software a Medida</a>
-<a class="px-4 py-3 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors flex items-center gap-3 font-semibold" href="chatbots.html"><span aria-hidden="true" class="material-symbols-outlined text-primary">smart_toy</span>ChatBots Inteligentes</a>
-<a class="px-4 py-3 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors flex items-center gap-3 font-semibold" href="landing-pages.html"><span aria-hidden="true" class="material-symbols-outlined text-primary">trending_up</span>Landing Pages &amp; Web</a>
-<a class="px-4 py-3 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors flex items-center gap-3 font-semibold" href="automatizacion.html"><span aria-hidden="true" class="material-symbols-outlined text-primary">tune</span>Automatización &amp; Diagnóstico</a>
-<a class="px-4 py-3 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors flex items-center gap-3 font-semibold" href="consultoria-ai.html"><span aria-hidden="true" class="material-symbols-outlined text-primary">model_training</span>IA &amp; Consultoría</a>
-<a class="px-4 py-3 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors flex items-center gap-3 font-semibold" href="data-analytics.html"><span aria-hidden="true" class="material-symbols-outlined text-primary">insights</span>Data Analytics &amp; BI</a>
-<a class="mt-4 px-4 py-3 rounded-lg bg-primary text-on-primary text-center font-semibold flex items-center justify-center gap-2" href="index.html#contacto"><span aria-hidden="true" class="material-symbols-outlined">mail</span>Contacto</a>
-</div>
-</div>
-<script>
-        function toggleMobileMenu(){
-            var m=document.getElementById('mobile-menu');
-            if(m){ m.classList.toggle('hidden'); var _open = !m.classList.contains('hidden'); document.body.style.overflow = _open ? 'hidden' : ''; document.querySelectorAll('[aria-controls="mobile-menu"]').forEach(function(b){ b.setAttribute('aria-expanded', _open); }); }
-        }
-</script>
-</body></html>
+</body>
+</html>
